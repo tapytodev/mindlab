@@ -1,0 +1,287 @@
+{
+  "nav": {
+    "logo": "Mind Lab",
+    "logoMark": "ML",
+    "tagline": "Psikoloji & Terapi Enstitüsü",
+    "links": [
+      {
+        "label": "Anasayfa",
+        "href": "/"
+      },
+      {
+        "label": "Hakkımızda",
+        "href": "/hakkimizda"
+      },
+      {
+        "label": "İletişim",
+        "href": "/iletisim"
+      }
+    ],
+    "cta": {
+      "label": "Randevu Al",
+      "href": "https://wa.me/905552220022"
+    }
+  },
+  "hero": {
+    "index": "01",
+    "label": "ENSTİTÜ — 2026",
+    "title": "Bilimsel temelli, kişiye özel terapi.",
+    "subtitle": "Mind Lab; klinik psikoloji, psikiyatri ve araştırma pratiğini bir araya getiren bir enstitüdür. Her vaka, kanıta dayalı yaklaşımlarla ve danışana özel formüle edilmiş bir protokol ile ele alınır.",
+    "cta": {
+      "primary": {
+        "label": "WhatsApp ile randevu al",
+        "href": "https://wa.me/905552220022"
+      },
+      "secondary": {
+        "label": "Yaklaşımlarımız",
+        "href": "#yaklasimlar"
+      }
+    },
+    "meta": [
+      {
+        "k": "Kuruluş",
+        "v": "İstanbul"
+      },
+      {
+        "k": "Yaklaşım",
+        "v": "Kanıta dayalı"
+      },
+      {
+        "k": "Format",
+        "v": "Yüz yüze · Online"
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1519302959554-a75be0afc82a?w=1400&q=80&auto=format&fit=crop"
+  },
+  "expertise": {
+    "index": "02",
+    "label": "YAKLAŞIMLAR",
+    "title": "Kanıta dayalı dört temel çerçeve.",
+    "description": "Klinik pratiğimiz, uluslararası literatürde etkililiği defalarca doğrulanmış dört ana psikoterapi yaklaşımı üzerine kuruludur. Her danışan için en uygun çerçeve, ilk değerlendirme görüşmesinde belirlenir.",
+    "items": [
+      {
+        "code": "BDT",
+        "title": "Bilişsel Davranışçı Terapi",
+        "summary": "Düşünce, duygu ve davranış arasındaki ilişkiyi yapılandırılmış protokollerle çalışan, kısa-orta süreli ve etkililiği en çok kanıtlanmış yaklaşım.",
+        "conditions": "Anksiyete · Depresyon · OKB · Panik"
+      },
+      {
+        "code": "EMDR",
+        "title": "Göz Hareketleriyle Duyarsızlaştırma",
+        "summary": "Travmatik anıların işlenmesi için geliştirilmiş, sekiz fazlı standart protokol. WHO ve APA tarafından travma için önerilen tedavilerden.",
+        "conditions": "Travma · PTSD · Fobi · Yas"
+      },
+      {
+        "code": "ŞT",
+        "title": "Şema Terapi",
+        "summary": "Erken dönem uyumsuz şemalara odaklanan, kişilik düzleminde derinleşen bütünleştirici uzun süreli yaklaşım.",
+        "conditions": "İlişki örüntüleri · Kişilik · Kronik depresyon"
+      },
+      {
+        "code": "ACT",
+        "title": "Kabul ve Kararlılık Terapisi",
+        "summary": "Psikolojik esnekliği artırmak için kabul, bilinçli farkındalık ve değer odaklı eylem süreçlerini kullanan üçüncü dalga davranışçı yaklaşım.",
+        "conditions": "Kronik stres · Kaygı · Yaşam geçişleri"
+      }
+    ]
+  },
+  "services": {
+    "index": "03",
+    "label": "HİZMETLER",
+    "title": "Klinik program.",
+    "description": "Yetişkin, çift, çocuk ve ergen düzeyinde tüm psikoterapi hizmetleri; gerektiğinde psikiyatri ile entegre yürütülür.",
+    "items": [
+      {
+        "n": "01",
+        "title": "Bilişsel Davranışçı Terapi (BDT)",
+        "desc": "Anksiyete, depresyon, OKB ve panik bozukluğu için yapılandırılmış protokoller."
+      },
+      {
+        "n": "02",
+        "title": "EMDR — Travma Terapisi",
+        "desc": "Tek olay ve kompleks travma için sekiz fazlı standart EMDR protokolü."
+      },
+      {
+        "n": "03",
+        "title": "Şema Terapi",
+        "desc": "Tekrarlayan ilişki örüntüleri ve kişilik düzeyinde çalışma."
+      },
+      {
+        "n": "04",
+        "title": "Kabul ve Kararlılık Terapisi (ACT)",
+        "desc": "Psikolojik esneklik ve değer odaklı yaşam çalışmaları."
+      },
+      {
+        "n": "05",
+        "title": "Çift Terapisi",
+        "desc": "Gottman ve EFT temelli çift çalışmaları; çatışma, bağlanma, kriz dönemleri."
+      },
+      {
+        "n": "06",
+        "title": "Çocuk & Ergen Psikolojisi",
+        "desc": "Gelişimsel değerlendirme, oyun terapisi ve ergen psikoterapisi."
+      },
+      {
+        "n": "07",
+        "title": "Psikiyatrik Değerlendirme & Yönlendirme",
+        "desc": "Gerekli durumlarda farmakoterapi planlaması ve disiplinler arası takip."
+      },
+      {
+        "n": "08",
+        "title": "Online Seans",
+        "desc": "Yurt içi ve yurt dışından şifreli görüntülü görüşme platformu üzerinden seans."
+      }
+    ]
+  },
+  "research": {
+    "index": "04",
+    "label": "ARAŞTIRMA & YAYIN",
+    "title": "Klinik pratik, akademik temele yaslanır.",
+    "description": "Mind Lab'in klinik kadrosu, ulusal ve uluslararası dergilerde yayınlanmış araştırmalar yürütür; akredite eğitim ve süpervizyon programlarında görev alır.",
+    "stats": [
+      {
+        "k": "Hakemli Yayın",
+        "v": "40+"
+      },
+      {
+        "k": "Vaka Süpervizyonu (yıllık)",
+        "v": "200+"
+      },
+      {
+        "k": "Akredite Eğitim",
+        "v": "12"
+      },
+      {
+        "k": "Yıllık Klinik Görüşme",
+        "v": "3.500+"
+      }
+    ],
+    "notes": [
+      "Türk Psikologlar Derneği · EMDR Türkiye · ISST (Şema Terapi) üyelikleri",
+      "Klinik veriler düzenli olarak iç denetim ve sonuç ölçümü ile takip edilir",
+      "Tüm klinisyenler aktif süpervizyon altında çalışır"
+    ]
+  },
+  "contact": {
+    "hero": {
+      "index": "01",
+      "label": "İLETİŞİM",
+      "title": "Ön görüşme için bize yazın.",
+      "description": "İlk randevudan önce kısa bir ön görüşme yaparız; talebinizi dinler, uygun klinisyeni öneririz. Bu ön görüşme ücretsizdir ve hiçbir bağlayıcılığı yoktur."
+    },
+    "whatsappCta": {
+      "label": "WhatsApp ile yazın",
+      "sub": "Genellikle 1 saat içinde yanıt veriyoruz",
+      "href": "https://wa.me/905552220022?text=Merhaba%2C%20%C3%B6n%20g%C3%B6r%C3%BC%C5%9Fme%20i%C3%A7in%20yazmak%20istiyorum."
+    },
+    "channels": [
+      {
+        "k": "Telefon / WhatsApp",
+        "v": "0555 222 00 22",
+        "href": "tel:+905552220022"
+      },
+      {
+        "k": "E-posta",
+        "v": "info@mindlab.com.tr",
+        "href": "mailto:info@mindlab.com.tr"
+      },
+      {
+        "k": "Instagram",
+        "v": "@mindlab.tr",
+        "href": "https://instagram.com/mindlab.tr"
+      }
+    ],
+    "address": {
+      "line1": "Büyükdere Caddesi No:127",
+      "line2": "Şişli / İstanbul",
+      "mapEmbed": "https://www.openstreetmap.org/export/embed.html?bbox=28.985%2C41.058%2C29.005%2C41.072&layer=mapnik&marker=41.065%2C28.995",
+      "mapLink": "https://www.openstreetmap.org/?mlat=41.065&mlon=28.995#map=16/41.065/28.995"
+    },
+    "hours": [
+      {
+        "k": "Pazartesi – Cuma",
+        "v": "09:00 – 21:00"
+      },
+      {
+        "k": "Cumartesi",
+        "v": "10:00 – 18:00"
+      },
+      {
+        "k": "Pazar",
+        "v": "Kapalı"
+      }
+    ],
+    "online": {
+      "title": "Online Seans",
+      "body": "Yurt içi ve yurt dışından danışanlarımıza şifreli görüntülü görüşme platformu üzerinden seans veriyoruz. Online seanslar, yüz yüze seanslarla aynı klinik standartta yürütülür."
+    }
+  },
+  "footer": {
+    "brand": "Mind Lab",
+    "tagline": "Psikoloji ve Terapi Enstitüsü",
+    "address": "Büyükdere Caddesi No:127, Şişli / İstanbul",
+    "columns": [
+      {
+        "title": "ENSTİTÜ",
+        "links": [
+          {
+            "label": "Anasayfa",
+            "href": "/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/hakkimizda"
+          },
+          {
+            "label": "İletişim",
+            "href": "/iletisim"
+          }
+        ]
+      },
+      {
+        "title": "YAKLAŞIMLAR",
+        "links": [
+          {
+            "label": "BDT",
+            "href": "/#yaklasimlar"
+          },
+          {
+            "label": "EMDR",
+            "href": "/#yaklasimlar"
+          },
+          {
+            "label": "Şema Terapi",
+            "href": "/#yaklasimlar"
+          },
+          {
+            "label": "ACT",
+            "href": "/#yaklasimlar"
+          }
+        ]
+      },
+      {
+        "title": "İLETİŞİM",
+        "links": [
+          {
+            "label": "0555 222 00 22",
+            "href": "tel:+905552220022"
+          },
+          {
+            "label": "info@mindlab.com.tr",
+            "href": "mailto:info@mindlab.com.tr"
+          },
+          {
+            "label": "@mindlab.tr",
+            "href": "https://instagram.com/mindlab.tr"
+          }
+        ]
+      }
+    ],
+    "legal": "Bu site sağlık tavsiyesi içermez. Acil durumlarda 112'yi arayınız."
+  },
+  "whatsapp": {
+    "phone": "905552220022",
+    "message": "Merhaba, Mind Lab için ön görüşme yapmak istiyorum.",
+    "label": "WhatsApp ile yazın"
+  }
+}
